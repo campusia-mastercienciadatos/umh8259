@@ -1,6 +1,6 @@
 /* ══ Simuladores de la 8259. ══ */
 const n1 = v => fmtN(redondea(v, 1)), n2 = v => fmtN(redondea(v, 2)), n3 = v => fmtN(redondea(v, 3)), n0 = v => fmtN(Math.round(v)), pc = v => n1(100 * v) + ' %';
-const NC = ['#1F5673', '#B5452B', '#0E7C66', '#C46A1B', '#6A4C93', '#7D778C'];
+const NC = ['#1F5673', '#B5452B', '#0E7C66', '#A85510', '#6A4C93', '#6B6579'];
 const Rc = c => bloqueCod(c, 'R');
 const elipse = (K, c, x, y, col, ds = '') => { const t = (K.a + K.c) / 2, d = Math.sqrt((K.a - K.c) ** 2 / 4 + K.b ** 2), l1 = Math.sqrt((t + d) * c), l2 = Math.sqrt(Math.max(0, t - d) * c), g = Math.atan2(2 * K.b, K.a - K.c) / 2; let s = ''; for (let i = 0; i <= 72; i++) { const u = i / 72 * 2 * Math.PI, X = K.mx + l1 * Math.cos(u) * Math.cos(g) - l2 * Math.sin(u) * Math.sin(g), Y = K.my + l1 * Math.cos(u) * Math.sin(g) + l2 * Math.sin(u) * Math.cos(g); s += (i ? 'L' : 'M') + r1(x(X)) + ' ' + r1(y(Y)); } return `<path d="${s}" fill="none" stroke="${col}" stroke-width="2.5" ${ds ? `stroke-dasharray="${ds}"` : ''}/>`; };
 
