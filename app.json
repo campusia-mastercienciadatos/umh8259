@@ -1,0 +1,109 @@
+{
+ "codigo": "8259",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Técnicas estadísticas para el aprendizaje I",
+  "en": "Statistical techniques for learning I",
+  "pt": "Técnicas estatísticas para a aprendizagem I"
+ },
+ "title": {
+  "es": "umh8259 · Técnicas estadísticas para el aprendizaje I",
+  "en": "umh8259 · Statistical techniques for learning I",
+  "pt": "umh8259 · Técnicas estatísticas para a aprendizagem I"
+ },
+ "eyebrow": {
+  "es": "UMH 8259 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8259 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8259 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "Entender los datos <em>antes de modelarlos</em>",
+  "en": "Understand the data <em>before modelling them</em>",
+  "pt": "Compreender os dados <em>antes de os modelar</em>"
+ },
+ "lede": {
+  "es": "Ocho laboratorios de probabilidad y aprendizaje no supervisado: mide la sorpresa, elige distribuciones, compara estimadores, lanza cien intervalos, caza atípicos escondidos, rellena huecos, gira ejes y agrupa puntos. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Eight labs on probability and unsupervised learning: measure surprise, choose distributions, compare estimators, launch a hundred intervals, catch hidden outliers, fill gaps, turn axes and group points. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Oito laboratórios de probabilidade e aprendizagem não supervisionada: meça a surpresa, escolha distribuições, compare estimadores, lance cem intervalos, apanhe atípicos escondidos, preencha lacunas, gire eixos e agrupe pontos. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Ocho laboratorios interactivos de apoyo a Técnicas estadísticas para el aprendizaje I (UMH 8259): probabilidad y entropía, inferencia, preprocesamiento, reducción de la dimensión y agrupamiento.",
+  "en": "Eight interactive labs supporting Statistical techniques for learning I (UMH 8259): probability and entropy, inference, preprocessing, dimension reduction and clustering.",
+  "pt": "Oito laboratórios interativos de apoio a Técnicas estatísticas para a aprendizagem I (UMH 8259): probabilidade e entropia, inferência, pré-processamento, redução da dimensão e agrupamento."
+ },
+ "modelo": {
+  "es": "Todos los datos son simulados y casi siempre en dos dimensiones, para poder verlos.",
+  "en": "All data are simulated and almost always two-dimensional, so that they can be seen.",
+  "pt": "Todos os dados são simulados e quase sempre em duas dimensões, para se poderem ver."
+ },
+ "tutor": "Pide primero un dibujo o una idea de los datos y después la fórmula.",
+ "desc": {
+  "es": "Entropía, distribuciones, estimación, atípicos, imputación, componentes principales y agrupamiento.",
+  "en": "Entropy, distributions, estimation, outliers, imputation, principal components and clustering.",
+  "pt": "Entropia, distribuições, estimação, atípicos, imputação, componentes principais e agrupamento."
+ },
+ "icono": "target",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "María Belén",
+   "apellidos": "Pérez Sánchez",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-1109-3789"
+  },
+  {
+   "nombre": "Raúl",
+   "apellidos": "Moragues Moncho",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0003-0380-7910"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "El estudiantado será capaz de identificar los casos atípicos de un banco de datos.",
+   "El estudiantado conocerá las diferentes técnicas de imputación de valores ausentes en un banco de datos.",
+   "El estudiantado conocerá la formalización matemática de las técnicas de reducción de la dimensionalidad.",
+   "El estudiantado será capaz de aplicar las técnicas multivariantes de reducción de la dimensionalidad mediante R y RStudio.",
+   "El estudiantado conocerá las diferentes técnicas de agrupamiento en grupos homogéneos en función de las similitudes (métodos de clasificación automática o no supervisada).",
+   "El estudiantado conocerá la formalización matemática de las técnicas de agrupamiento.",
+   "El estudiantado será capaz de aplicar las técnicas multivariantes de agrupamiento mediante R y RStudio",
+   "El estudiantado será capaz de calcular la entropía de Shanon y así como su interpretación.",
+   "El estudiantado conocerá el concepto de estimador",
+   "El estudiantado será capaz de resolver problemas de estimación puntual, de intervalos de confianza y de contraste de hipótesis, así como su interpretación",
+   "El estudiantado conocerá las diferentes distribuciones de probabilidad discretas y continuas y en el entorno en que deben de ser utilizadas desde una aplicación teórico-práctica con R"
+  ],
+  "ra_en": [
+   "Students will be able to identify outlier cases in a database.",
+   "Students will be introduced to the different techniques for imputation of missing values in a database.",
+   "Students will learn the mathematical formalisation of dimensionality reduction techniques.",
+   "Students will be able to apply multivariate dimensionality reduction techniques using R and RStudio.",
+   "Students will learn about the different techniques for grouping into homogeneous groups according to similarities (automatic or unsupervised classification methods).",
+   "Students will learn the mathematical formalisation of grouping techniques.",
+   "Students will be able to apply multivariate clustering techniques using R and RStudio.",
+   "El estudiantado será capaz de calcular la entropía de Shanon y así como su interpretación.",
+   "Students will be introduced to the concept of estimator",
+   "Students will be able to solve problems of point estimation, confidence intervals and hypothesis testing, as well as their interpretation.",
+   "The student will know the different discrete and continuous probability distributions and in the environment in which they must be used from a theoretical-practical application with R."
+  ],
+  "ud_es": [
+   "Probabilidad y Entropía",
+   "Inferencia Estadística",
+   "Preprocesamiento",
+   "Reducción de la dimensión",
+   "Técnicas de agrupamiento"
+  ],
+  "ud_en": [
+   "Probability and Entropy",
+   "Statistical Inference",
+   "Pre-processing",
+   "Dimension reduction",
+   "Clustering techniques"
+  ],
+  "val": "29/06/2026"
+ }
+}

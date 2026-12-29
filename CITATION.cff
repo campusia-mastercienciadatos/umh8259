@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8259: interactive labs for Statistical techniques for learning I (UMH Master's Degree in Computational Statistics and Data Science for Decision Making)"
+version: "1.0.0"
+doi: "10.5281/zenodo.25769843"
+license: MIT
+url: "https://campusia-mastercienciadatos.github.io/umh8259/"
+repository-code: "https://github.com/campusia-mastercienciadatos/umh8259"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Pérez Sánchez"
+    given-names: "María Belén"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-1109-3789"
+  - family-names: "Moragues Moncho"
+    given-names: "Raúl"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0003-0380-7910"
+keywords:
+  - entropy
+  - statistical inference
+  - outliers
+  - imputation
+  - principal component analysis
+  - clustering
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
